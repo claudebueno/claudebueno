@@ -1,4 +1,4 @@
 - 👋 Hi, I’m @claudebueno
 - 👀 I’m interested in web & mobile development
-- 🌱 I’m currently learning using AI agent and Game Dev.
+- 🌱 I’m currently learning to use AI agent and Game Dev.
 - 📫 How to reach me : [my blog's contact page](https://www.claudebueno.com/contact)
